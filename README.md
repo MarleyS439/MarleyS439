@@ -1,10 +1,10 @@
 <h1 align="left">Hey 👋, I'm Marley</h1>
 
 <p align="left">
-  <b>Data Engineering</b> · <b>Python</b> · <b>Java</b> · Native apps for KDE Plasma
+  <b>Data Engineering</b> · <b>Python</b> · <b>SQL</b> · Native apps for KDE Plasma
 </p>
 
-<p align="left">I work in <b>data engineering</b>, using <b>Python</b>, <b>Java</b> and <b>SQL</b> to collect, transform and organize data. I started in web development and still love building things end to end: back-end APIs, databases and native Linux desktop apps.<br><br>In my free time I build free-to-use apps for KDE Plasma, and I'm always open to new opportunities.</p>
+<p align="left">I work in <b>data engineering</b>, mostly with <b>Python</b> and <b>SQL</b>, and also <b>Java</b>, to collect, transform and organize data. I started in web development and still love building things end to end: back-end APIs, databases and native Linux desktop apps.<br><br>In my free time I build free-to-use apps for KDE Plasma, and I'm always open to new opportunities.</p>
 
 <h2 align="left">About Me</h2>
 
@@ -13,7 +13,7 @@
 <h2 align="left">What I Do</h2>
 
 <ul align="left">
-  <li><b>Data engineering:</b> data processing and automation with Python and Java, SQL and relational databases (MySQL, MariaDB, SQLite)</li>
+  <li><b>Data engineering:</b> data processing and automation mainly with Python and SQL, and also Java, on relational databases (MySQL, MariaDB, SQLite)</li>
   <li><b>Back-end:</b> REST APIs with Java and Spring Boot, database access with JDBC</li>
   <li><b>Desktop apps:</b> native KDE Plasma apps with C++, Qt 6, QML and Kirigami, and with Python and Qt</li>
   <li><b>Web:</b> HTML, Tailwind CSS, JavaScript, PHP and Node.js</li>
