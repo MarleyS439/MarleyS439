@@ -8,7 +8,7 @@
 
 <h2 align="left">About Me</h2>
 
-<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
+<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎓 Computer Science at SPTECH (São Paulo Tech School)<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
 
 <h2 align="left">What I Do</h2>
 
@@ -56,14 +56,45 @@
 
 <h2 align="left">🚀 Featured Projects</h2>
 
+<h3 align="left">📊 Data and back-end</h3>
+
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**KTasks**](https://github.com/MarleyS439/ktasks) | Offline-first tasks, priority matrix, Pomodoro, routine and encrypted journal for KDE Plasma, with Nextcloud sync | C++, Qt 6, Kirigami, SQLite |
+| [**Atmos Watch**](https://github.com/MarleyS439/atmos-watch) | Collects and reads machine metrics (CPU, disk and RAM) for monitoring | Python, psutil |
+| [**Taskys API**](https://github.com/MarleyS439/taskys-api) | REST API with authentication, lists and tasks for the Taskys organizer | Java, Spring Boot |
+| [**Taskys**](https://github.com/MarleyS439/taskys) | To-do list web app that consumes the Taskys API | HTML, CSS, JavaScript |
+| [**Jogos JDBC**](https://github.com/MarleyS439/jogos-jdbc) | Game catalog with database access through JDBC | Java, MariaDB |
+| [**PDF Compressor**](https://github.com/MarleyS439/pdf-compressor) | Small tool to compress PDF files | Python, Bash |
+
+<h3 align="left">🐧 Apps for KDE Plasma</h3>
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**KTasks**](https://github.com/MarleyS439/ktasks) | Offline-first tasks, priority matrix, Pomodoro, routine and encrypted journal, with Nextcloud sync | C++, Qt 6, Kirigami, SQLite |
 | [**Kepler**](https://github.com/MarleyS439/kepler) | Local voice and text assistant for Linux, powered by local AI models | Python, Ollama, Whisper |
-| [**KDock**](https://github.com/MarleyS439/kdock) | Native Docker manager for KDE Plasma: containers, images, volumes and live logs | C++, Qt 6, Kirigami |
 | [**Koin**](https://github.com/MarleyS439/koin) | Personal finance manager with budgets, forecasts and PDF/XLSX reports | Python, Qt 6, Kirigami |
 | [**KRest**](https://github.com/MarleyS439/krest) | HTTP/REST API client with collections, environments and Postman/OpenAPI import | Python, Qt 6 |
-| [**Taskys API**](https://github.com/MarleyS439/taskys-api) | REST API for the Taskys task organizer | Java, Spring Boot |
+| [**KDock**](https://github.com/MarleyS439/kdock) | Native Docker manager: containers, images, volumes and live logs | C++, Qt 6, Kirigami |
+| [**KTune**](https://github.com/MarleyS439/ktune) | Storage and performance optimizer for KDE Plasma 6 | C++, Qt 6, Kirigami |
+| [**KLLM**](https://github.com/MarleyS439/kllm) | Chat client for local AI models (Ollama and llamafile) | Python, Qt 6 |
+| [**KChat**](https://github.com/MarleyS439/kchat) | Chat with people nearby over Bluetooth, plus regional Nostr channels | Rust, Python, Qt 6 |
+| [**Welbeing**](https://github.com/MarleyS439/welbeing) | Digital wellbeing daemon and System Settings module: eye care, breaks and app usage | C++, Qt 6, KDE Frameworks |
+
+<h3 align="left">🎓 Academic projects (SPTECH)</h3>
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Framing**](https://github.com/MarleyS439/framing) | Social network for photographers: feed, uploads, likes, comments and hashtags | Node.js, Express, MySQL, JavaScript |
+| [**Aerasense**](https://github.com/MarleyS439/aerasense) | LPG gas leak detection with Arduino sensors, a Node.js API and a web dashboard | Arduino, Node.js, MySQL |
+| [**Litera**](https://github.com/MarleyS439/litera-v) | Educational games to help children learn to read and write | PHP, JavaScript |
+
+<h3 align="left">🌐 Web and tools</h3>
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Recanto Nazareno**](https://github.com/MarleyS439/recanto-nazareno) | Website for an event venue, with photo gallery, 360° tour and visit scheduling | PHP, Tailwind CSS, Three.js |
+| [**Kate Discord Presence**](https://github.com/MarleyS439/kate-discord-presence) | Shows what you are editing in the Kate editor on Discord | Python |
+| [**Processador de Imagens**](https://github.com/MarleyS439/Processador-de-Imagens) | Script that joins JPG images into a single PDF | Bash |
 
 <p align="left">More KDE Plasma apps at <a href="https://marleys439.github.io">marleys439.github.io</a>.</p>
 
