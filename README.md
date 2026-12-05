@@ -8,7 +8,7 @@
 
 <h2 align="left">About Me</h2>
 
-<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎓 Computer Science at SPTECH (São Paulo Tech School)<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
+<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎓 Computer Science at SPTECH (São Paulo Tech School)<br>🏫 Systems Development technical course at ETEC de Guaianases<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
 
 <h2 align="left">What I Do</h2>
 
@@ -61,7 +61,6 @@
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**Atmos Watch**](https://github.com/MarleyS439/atmos-watch) | Collects and reads machine metrics (CPU, disk and RAM) for monitoring | Python, psutil |
 | [**Taskys API**](https://github.com/MarleyS439/taskys-api) | REST API with authentication, lists and tasks for the Taskys organizer | Java, Spring Boot |
 | [**Taskys**](https://github.com/MarleyS439/taskys) | To-do list web app that consumes the Taskys API | HTML, CSS, JavaScript |
 | [**Jogos JDBC**](https://github.com/MarleyS439/jogos-jdbc) | Game catalog with database access through JDBC | Java, MariaDB |
@@ -81,15 +80,9 @@
 | [**KChat**](https://github.com/MarleyS439/kchat) | Chat with people nearby over Bluetooth, plus regional Nostr channels | Rust, Python, Qt 6 |
 | [**Welbeing**](https://github.com/MarleyS439/welbeing) | Digital wellbeing daemon and System Settings module: eye care, breaks and app usage | C++, Qt 6, KDE Frameworks |
 
-<h3 align="left">🎓 Academic projects (SPTECH)</h3>
+<h3 align="left">🎓 SPTECH: Computer Science</h3>
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**Framing**](https://github.com/MarleyS439/framing) | Social network for photographers: feed, uploads, likes, comments and hashtags | Node.js, Express, MySQL, JavaScript |
-| [**Aerasense**](https://github.com/MarleyS439/aerasense) | LPG gas leak detection with Arduino sensors, a Node.js API and a web dashboard | Arduino, Node.js, MySQL |
-| [**Litera**](https://github.com/MarleyS439/litera-v) | Educational games to help children learn to read and write | PHP, JavaScript |
-
-<h4 align="left">📡 V-OOH: DOOH device monitoring (academic team project)</h4>
+<h4 align="left">📡 V-OOH: DOOH device monitoring (team project)</h4>
 
 <p align="left">A platform that collects, processes and displays hardware telemetry (CPU, RAM, disk, network and processes) from Digital Out Of Home displays. I was the top contributor to the platform and the main author of the monitoring agent.</p>
 
@@ -98,6 +91,22 @@
 | [**VOOH**](https://github.com/V-OOH/vooh) | Monitoring dashboard with time-series charts and alerts | Top contributor (150 of 425 commits, team of 11) | Node.js, Express, JavaScript, ApexCharts |
 | [**Agent VOOH**](https://github.com/V-OOH/agent-vooh) | Agent that captures device metrics and sends the raw data to AWS S3 | Main author (58 of 67 commits) | Python, psutil, boto3 (AWS S3) |
 | [**ETL VOOH**](https://github.com/V-OOH/ETL-vooh) | Extract, transform and load script for the agent's raw data | Contributor | Python |
+
+<h4 align="left">Other SPTECH projects</h4>
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Framing**](https://github.com/MarleyS439/framing) | Social network for photographers: feed, uploads, likes, comments and hashtags | Node.js, Express, MySQL, JavaScript |
+| [**Aerasense**](https://github.com/MarleyS439/aerasense) | LPG gas leak detection with Arduino sensors, a Node.js API and a web dashboard | Arduino, Node.js, MySQL |
+| [**Atmos Watch**](https://github.com/MarleyS439/atmos-watch) | Collects and reads machine metrics (CPU, disk and RAM) for monitoring | Python, psutil |
+
+<h3 align="left">🏫 ETEC de Guaianases: Systems Development</h3>
+
+| Project | What it is | My part | Built with |
+| --- | --- | --- | --- |
+| [**Litera**](https://github.com/Illumi-Etec/litera) | Final course project (TCC): educational games to help Brazilian children learn to read and write | Top contributor (117 of 190 commits, team of 6) | PHP, JavaScript, HTML, CSS |
+| [**Illumi**](https://github.com/Illumi-Etec/illumi) | Website of Illumi, the fictional company created for the final course project | Contributor | HTML, CSS |
+| [**Green House**](https://github.com/MarleyS439/greenHouse) | Real estate website built in class | Author | HTML, CSS, JavaScript, PHP, MySQL |
 
 <h3 align="left">🌐 Web and tools</h3>
 
