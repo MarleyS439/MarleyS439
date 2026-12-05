@@ -1,14 +1,14 @@
 <h1 align="left">Hey 👋, I'm Marley</h1>
 
 <p align="left">
-  <b>Data Engineering</b> · <b>Python</b> · <b>SQL</b> · Native apps for KDE Plasma
+  <b>Computer Science student</b> · <b>Data Engineering</b> · <b>Python</b> · <b>SQL</b> · Native apps for KDE Plasma
 </p>
 
-<p align="left">I work in <b>data engineering</b>, mostly with <b>Python</b> and <b>SQL</b>, and also <b>Java</b>, to collect, transform and organize data. I started in web development and still love building things end to end: back-end APIs, databases and native Linux desktop apps.<br><br>In my free time I build free-to-use apps for KDE Plasma, and I'm always open to new opportunities.</p>
+<p align="left">I'm an undergraduate <b>Computer Science</b> student at SPTECH and I work in <b>data engineering</b>, mostly with <b>Python</b> and <b>SQL</b>, and also <b>Java</b>, to collect, transform and organize data. I started in web development and still love building things end to end: back-end APIs, databases and native Linux desktop apps.<br><br>In my free time I build free-to-use apps for KDE Plasma, and I'm always open to new opportunities.</p>
 
 <h2 align="left">About Me</h2>
 
-<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎓 Computer Science at SPTECH (São Paulo Tech School)<br>🏫 Systems Development technical course at ETEC de Guaianases<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
+<p align="left">✨ Creating bugs since 2000<br>📊 Working with data engineering: pipelines, databases and data quality<br>🐧 Linux user, KDE Plasma fan and app developer<br>📚 Learning something new every day<br>🎓 Undergraduate student in Computer Science at SPTECH (São Paulo Tech School)<br>🏫 Systems Development technical course at ETEC de Guaianases<br>🎲 Fun fact: I'm passionate about finding new ways to reinvent myself</p>
 
 <h2 align="left">What I Do</h2>
 
