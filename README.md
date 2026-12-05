@@ -86,11 +86,11 @@
 
 <p align="left">A platform that collects, processes and displays hardware telemetry (CPU, RAM, disk, network and processes) from Digital Out Of Home displays. I was the top contributor to the platform and the main author of the monitoring agent.</p>
 
-| Project | What it is | My part | Built with |
-| --- | --- | --- | --- |
-| [**VOOH**](https://github.com/V-OOH/vooh) | Monitoring dashboard with time-series charts and alerts | Top contributor (150 of 425 commits, team of 11) | Node.js, Express, JavaScript, ApexCharts |
-| [**Agent VOOH**](https://github.com/V-OOH/agent-vooh) | Agent that captures device metrics and sends the raw data to AWS S3 | Main author (58 of 67 commits) | Python, psutil, boto3 (AWS S3) |
-| [**ETL VOOH**](https://github.com/V-OOH/ETL-vooh) | Extract, transform and load script for the agent's raw data | Contributor | Python |
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**VOOH**](https://github.com/V-OOH/vooh) | Monitoring dashboard with time-series charts and alerts | Node.js, Express, JavaScript, ApexCharts |
+| [**Agent VOOH**](https://github.com/V-OOH/agent-vooh) | Agent that captures device metrics and sends the raw data to AWS S3 | Python, psutil, boto3 (AWS S3) |
+| [**ETL VOOH**](https://github.com/V-OOH/ETL-vooh) | Extract, transform and load script for the agent's raw data | Python |
 
 <h4 align="left">Other SPTECH projects</h4>
 
@@ -102,11 +102,11 @@
 
 <h3 align="left">🏫 ETEC de Guaianases: Systems Development</h3>
 
-| Project | What it is | My part | Built with |
-| --- | --- | --- | --- |
-| [**Litera**](https://github.com/Illumi-Etec/litera) | Final course project (TCC): educational games to help Brazilian children learn to read and write | Top contributor (117 of 190 commits, team of 6) | PHP, JavaScript, HTML, CSS |
-| [**Illumi**](https://github.com/Illumi-Etec/illumi) | Website of Illumi, the fictional company created for the final course project | Contributor | HTML, CSS |
-| [**Green House**](https://github.com/MarleyS439/greenHouse) | Real estate website built in class | Author | HTML, CSS, JavaScript, PHP, MySQL |
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [**Litera**](https://github.com/Illumi-Etec/litera) | Final course project (TCC): educational games to help Brazilian children learn to read and write | PHP, JavaScript, HTML, CSS |
+| [**Illumi**](https://github.com/Illumi-Etec/illumi) | Website of Illumi, the fictional company created for the final course project | HTML, CSS |
+| [**Green House**](https://github.com/MarleyS439/greenHouse) | Real estate website built in class | HTML, CSS, JavaScript, PHP, MySQL |
 
 <h3 align="left">🌐 Web and tools</h3>
 
