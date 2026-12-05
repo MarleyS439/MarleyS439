@@ -67,16 +67,6 @@
 | [**Jogos JDBC**](https://github.com/MarleyS439/jogos-jdbc) | Game catalog with database access through JDBC | Java, MariaDB |
 | [**PDF Compressor**](https://github.com/MarleyS439/pdf-compressor) | Small tool to compress PDF files | Python, Bash |
 
-<h3 align="left">📡 V-OOH: DOOH device monitoring (team project, SPTECH)</h3>
-
-<p align="left">A platform that collects, processes and displays hardware telemetry (CPU, RAM, disk, network and processes) from Digital Out Of Home displays. I was the top contributor to the platform and the main author of the monitoring agent.</p>
-
-| Project | What it is | My part | Built with |
-| --- | --- | --- | --- |
-| [**VOOH**](https://github.com/V-OOH/vooh) | Monitoring dashboard with time-series charts and alerts | Top contributor (150 of 425 commits, team of 11) | Node.js, Express, JavaScript, ApexCharts |
-| [**Agent VOOH**](https://github.com/V-OOH/agent-vooh) | Agent that captures device metrics and sends the raw data to AWS S3 | Main author (58 of 67 commits) | Python, psutil, boto3 (AWS S3) |
-| [**ETL VOOH**](https://github.com/V-OOH/ETL-vooh) | Extract, transform and load script for the agent's raw data | Contributor | Python |
-
 <h3 align="left">🐧 Apps for KDE Plasma</h3>
 
 | Project | What it is | Built with |
@@ -98,6 +88,16 @@
 | [**Framing**](https://github.com/MarleyS439/framing) | Social network for photographers: feed, uploads, likes, comments and hashtags | Node.js, Express, MySQL, JavaScript |
 | [**Aerasense**](https://github.com/MarleyS439/aerasense) | LPG gas leak detection with Arduino sensors, a Node.js API and a web dashboard | Arduino, Node.js, MySQL |
 | [**Litera**](https://github.com/MarleyS439/litera-v) | Educational games to help children learn to read and write | PHP, JavaScript |
+
+<h4 align="left">📡 V-OOH: DOOH device monitoring (academic team project)</h4>
+
+<p align="left">A platform that collects, processes and displays hardware telemetry (CPU, RAM, disk, network and processes) from Digital Out Of Home displays. I was the top contributor to the platform and the main author of the monitoring agent.</p>
+
+| Project | What it is | My part | Built with |
+| --- | --- | --- | --- |
+| [**VOOH**](https://github.com/V-OOH/vooh) | Monitoring dashboard with time-series charts and alerts | Top contributor (150 of 425 commits, team of 11) | Node.js, Express, JavaScript, ApexCharts |
+| [**Agent VOOH**](https://github.com/V-OOH/agent-vooh) | Agent that captures device metrics and sends the raw data to AWS S3 | Main author (58 of 67 commits) | Python, psutil, boto3 (AWS S3) |
+| [**ETL VOOH**](https://github.com/V-OOH/ETL-vooh) | Extract, transform and load script for the agent's raw data | Contributor | Python |
 
 <h3 align="left">🌐 Web and tools</h3>
 
