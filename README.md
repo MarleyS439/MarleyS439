@@ -13,7 +13,7 @@
 <h2 align="left">What I Do</h2>
 
 <ul align="left">
-  <li><b>Data engineering:</b> data processing and automation mainly with Python and SQL, and also Java, on relational databases (MySQL, MariaDB, SQLite)</li>
+  <li><b>Data engineering:</b> data processing and automation mainly with Python and SQL, and also Java, on relational databases (MySQL, MariaDB, SQLite), and data analysis with R</li>
   <li><b>Back-end:</b> REST APIs with Java and Spring Boot, database access with JDBC</li>
   <li><b>Desktop apps:</b> native KDE Plasma apps with C++, Qt 6, QML and Kirigami, and with Python and Qt</li>
   <li><b>Web:</b> HTML, Tailwind CSS, JavaScript, PHP and Node.js</li>
@@ -25,6 +25,7 @@
 <p align="left"><b>Data and back-end</b></p>
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python logo" title="Python" style="margin: 10px" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" height="40" alt="R logo" title="R" style="margin: 10px" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java logo" title="Java" style="margin: 10px" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="Spring logo" title="Spring Boot" style="margin: 10px" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" alt="MySQL logo" title="MySQL" style="margin: 10px" />
