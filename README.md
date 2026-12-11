@@ -136,4 +136,7 @@
   <a href="https://marleys439.github.io" title="Open my website">
     <img src="https://img.shields.io/static/v1?message=Website&logo=kde&label=&color=1D99F3&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Website" />
   </a>
+  <a href="https://marleys439.github.io/portfolio/" title="Open my portfolio">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=githubpages&label=&color=222222&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Portfolio" />
+  </a>
 </div>
